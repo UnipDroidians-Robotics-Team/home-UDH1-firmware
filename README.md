@@ -275,6 +275,6 @@ CMD:0.0;0.0
 
 - [`home-UDH1-guide`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git)
 - [`home-UDH1-bringup`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-bringup.git)
-- [`home-UDH1-navigation`]()
-- [`home-UDH1-teleop`]()
-- [`home-UDH1-description`]()
+- [`home-UDH1-navigation`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-navigation.git)
+- [`home-UDH1-teleop`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-teleop.git)
+- [`home-UDH1-description`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-description.git)

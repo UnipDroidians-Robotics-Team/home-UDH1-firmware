@@ -274,7 +274,7 @@ CMD:0.0;0.0
 ## Repositórios relacionados
 
 - [`home-UDH1-guide`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git)
-- [`home-UDH1-bringup`]()
+- [`home-UDH1-bringup`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-bringup.git)
 - [`home-UDH1-navigation`]()
 - [`home-UDH1-teleop`]()
 - [`home-UDH1-description`]()

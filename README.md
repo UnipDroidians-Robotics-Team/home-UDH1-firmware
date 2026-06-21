@@ -122,7 +122,7 @@ cd ~/UnipDroidian/Home/UDH1/src
 Clone o repositório:
 
 ```bash
-git clone https://github.com/UnipDroidians/home-UDH1-firmware.git
+git clone https://github.com/UnipDroidians-Robotics-Team/home-UDH1-firmware.git
 ```
 
 ## Compilação e gravação
